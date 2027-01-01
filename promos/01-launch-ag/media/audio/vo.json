@@ -1,0 +1,541 @@
+{
+ "engine": "azure",
+ "text": "[tense curiosity] Moving to a new city? Finding a rental remotely used to be a gamble.\n[urgent] Shady listings, endless German paperwork, and wiring thousands of Euros into the void.\n[excited] Meet Wohna. The all-in-one platform built for seamless remote renting.\n[confident] Explore verified student rooms, furnished studios, and flexible business stays across Vienna.\n[thoughtful reflection] Every home is verified with transparent pricing, real photos, and guaranteed availability.\n[warm encouragement] Chat directly with vetted housing providers, and lock in your reservation in minutes.\n[confident] Your deposit stays completely protected in secure escrow, released only after a successful move-in.\n[playful] Review and e-sign your legal tenancy agreement online. Zero paperwork. Zero stress.\n[excited] Search. Book. Sign. Welcome home with Wohna.",
+ "words": [
+  {
+   "word": "Moving",
+   "start": 0.072812,
+   "end": 0.351937
+  },
+  {
+   "word": "to",
+   "start": 0.351937,
+   "end": 0.485437
+  },
+  {
+   "word": "a",
+   "start": 0.485437,
+   "end": 0.5339779
+  },
+  {
+   "word": "new",
+   "start": 0.533979,
+   "end": 0.776687
+  },
+  {
+   "word": "city?",
+   "start": 0.776708,
+   "end": 1.177187
+  },
+  {
+   "word": "Finding",
+   "start": 1.6019369,
+   "end": 1.9417489
+  },
+  {
+   "word": "a",
+   "start": 1.94175,
+   "end": 1.978145
+  },
+  {
+   "word": "rental",
+   "start": 1.978145,
+   "end": 2.4878530000000003
+  },
+  {
+   "word": "remotely",
+   "start": 2.487854,
+   "end": 3.228145
+  },
+  {
+   "word": "used",
+   "start": 3.446604,
+   "end": 3.6650409999999995
+  },
+  {
+   "word": "to",
+   "start": 3.665041,
+   "end": 3.7135819
+  },
+  {
+   "word": "be",
+   "start": 3.725729,
+   "end": 3.859229
+  },
+  {
+   "word": "a",
+   "start": 3.871354,
+   "end": 3.9077699000000004
+  },
+  {
+   "word": "gamble.",
+   "start": 3.919895,
+   "end": 4.441749
+  },
+  {
+   "word": "Shady",
+   "start": 5.187729,
+   "end": 5.500229
+  },
+  {
+   "word": "listings,",
+   "start": 5.500229,
+   "end": 6.090499
+  },
+  {
+   "word": "endless",
+   "start": 6.159958,
+   "end": 6.507187
+  },
+  {
+   "word": "German",
+   "start": 6.51875,
+   "end": 6.854395
+  },
+  {
+   "word": "paperwork,",
+   "start": 6.854395,
+   "end": 7.467811
+  },
+  {
+   "word": "and",
+   "start": 7.710895,
+   "end": 7.7919149999999995
+  },
+  {
+   "word": "wiring",
+   "start": 7.803479,
+   "end": 8.335895
+  },
+  {
+   "word": "thousands",
+   "start": 8.347458,
+   "end": 8.868291
+  },
+  {
+   "word": "of",
+   "start": 8.868291,
+   "end": 8.9145819
+  },
+  {
+   "word": "Euros",
+   "start": 8.914583,
+   "end": 9.400687
+  },
+  {
+   "word": "into",
+   "start": 9.400708,
+   "end": 9.574311999999999
+  },
+  {
+   "word": "the",
+   "start": 9.585895,
+   "end": 9.64377
+  },
+  {
+   "word": "void.",
+   "start": 9.655333,
+   "end": 10.048853000000001
+  },
+  {
+   "word": "Meet",
+   "start": 10.780791,
+   "end": 10.977541
+  },
+  {
+   "word": "Wohna.",
+   "start": 10.989125,
+   "end": 11.394207999999999
+  },
+  {
+   "word": "The",
+   "start": 11.75302,
+   "end": 11.845602999999999
+  },
+  {
+   "word": "all-in-one",
+   "start": 11.857187,
+   "end": 12.470603
+  },
+  {
+   "word": "platform",
+   "start": 12.470604,
+   "end": 12.991437
+  },
+  {
+   "word": "built",
+   "start": 13.00302,
+   "end": 13.327103
+  },
+  {
+   "word": "for",
+   "start": 13.51227,
+   "end": 13.697457
+  },
+  {
+   "word": "seamless",
+   "start": 13.709041,
+   "end": 14.287749
+  },
+  {
+   "word": "remote",
+   "start": 14.299312,
+   "end": 14.762270000000001
+  },
+  {
+   "word": "renting.",
+   "start": 14.773854,
+   "end": 15.144229
+  },
+  {
+   "word": "Explore",
+   "start": 15.858562,
+   "end": 16.433562
+  },
+  {
+   "word": "verified",
+   "start": 16.433562,
+   "end": 17.083561999999997
+  },
+  {
+   "word": "student",
+   "start": 17.083562,
+   "end": 17.471062
+  },
+  {
+   "word": "rooms,",
+   "start": 17.471062,
+   "end": 17.983562
+  },
+  {
+   "word": "furnished",
+   "start": 18.196062,
+   "end": 18.608562000000003
+  },
+  {
+   "word": "studios,",
+   "start": 18.608562,
+   "end": 19.308562
+  },
+  {
+   "word": "and",
+   "start": 19.483562,
+   "end": 19.583562
+  },
+  {
+   "word": "flexible",
+   "start": 19.583562,
+   "end": 20.058562000000002
+  },
+  {
+   "word": "business",
+   "start": 20.058562,
+   "end": 20.533562
+  },
+  {
+   "word": "stays",
+   "start": 20.696062,
+   "end": 21.121062000000002
+  },
+  {
+   "word": "across",
+   "start": 21.196062,
+   "end": 21.583562
+  },
+  {
+   "word": "Vienna.",
+   "start": 21.583562,
+   "end": 22.083562
+  },
+  {
+   "word": "Every",
+   "start": 22.841187,
+   "end": 23.099332
+  },
+  {
+   "word": "home",
+   "start": 23.099333,
+   "end": 23.52052
+  },
+  {
+   "word": "is",
+   "start": 23.629229,
+   "end": 23.846624
+  },
+  {
+   "word": "verified",
+   "start": 23.846625,
+   "end": 24.621083
+  },
+  {
+   "word": "with",
+   "start": 24.634666,
+   "end": 24.770540999999998
+  },
+  {
+   "word": "transparent",
+   "start": 24.784125,
+   "end": 25.490645
+  },
+  {
+   "word": "pricing,",
+   "start": 25.490645,
+   "end": 26.102061
+  },
+  {
+   "word": "real",
+   "start": 26.577583,
+   "end": 26.862916000000002
+  },
+  {
+   "word": "photos,",
+   "start": 26.8765,
+   "end": 27.637375
+  },
+  {
+   "word": "and",
+   "start": 27.909125,
+   "end": 28.031416
+  },
+  {
+   "word": "guaranteed",
+   "start": 28.044979,
+   "end": 28.656395
+  },
+  {
+   "word": "availability.",
+   "start": 28.656395,
+   "end": 29.390082
+  },
+  {
+   "word": "Chat",
+   "start": 30.183937,
+   "end": 30.509457
+  },
+  {
+   "word": "directly",
+   "start": 30.522479,
+   "end": 31.264666000000002
+  },
+  {
+   "word": "with",
+   "start": 31.381854,
+   "end": 31.577166000000002
+  },
+  {
+   "word": "vetted",
+   "start": 31.590187,
+   "end": 31.993832
+  },
+  {
+   "word": "housing",
+   "start": 32.006854,
+   "end": 32.384457999999995
+  },
+  {
+   "word": "providers,",
+   "start": 32.384458,
+   "end": 33.087583
+  },
+  {
+   "word": "and",
+   "start": 33.465187,
+   "end": 33.647478
+  },
+  {
+   "word": "lock",
+   "start": 33.647479,
+   "end": 33.972998999999994
+  },
+  {
+   "word": "in",
+   "start": 33.9860199,
+   "end": 34.0901859
+  },
+  {
+   "word": "your",
+   "start": 34.103208,
+   "end": 34.207374
+  },
+  {
+   "word": "reservation",
+   "start": 34.2203949,
+   "end": 34.8714359
+  },
+  {
+   "word": "in",
+   "start": 34.884458,
+   "end": 34.962583
+  },
+  {
+   "word": "minutes.",
+   "start": 34.962583,
+   "end": 35.483416000000005
+  },
+  {
+   "word": "Your",
+   "start": 36.258937,
+   "end": 36.396437000000006
+  },
+  {
+   "word": "deposit",
+   "start": 36.396437,
+   "end": 36.958937
+  },
+  {
+   "word": "stays",
+   "start": 36.971437,
+   "end": 37.483937000000005
+  },
+  {
+   "word": "completely",
+   "start": 37.496437,
+   "end": 38.096437
+  },
+  {
+   "word": "protected",
+   "start": 38.108937,
+   "end": 38.696436999999996
+  },
+  {
+   "word": "in",
+   "start": 38.708937,
+   "end": 38.833937
+  },
+  {
+   "word": "secure",
+   "start": 38.833937,
+   "end": 39.383936999999996
+  },
+  {
+   "word": "escrow,",
+   "start": 39.546437,
+   "end": 40.121437
+  },
+  {
+   "word": "released",
+   "start": 40.558937,
+   "end": 40.996437
+  },
+  {
+   "word": "only",
+   "start": 41.121437,
+   "end": 41.496437
+  },
+  {
+   "word": "after",
+   "start": 41.508937,
+   "end": 41.833937000000006
+  },
+  {
+   "word": "a",
+   "start": 41.833937,
+   "end": 41.871437
+  },
+  {
+   "word": "successful",
+   "start": 41.883937,
+   "end": 42.521437000000006
+  },
+  {
+   "word": "move-in.",
+   "start": 42.533937,
+   "end": 42.983937000000005
+  },
+  {
+   "word": "Review",
+   "start": 43.730562,
+   "end": 44.17527
+  },
+  {
+   "word": "and",
+   "start": 44.187291,
+   "end": 44.379603
+  },
+  {
+   "word": "e-sign",
+   "start": 44.511812,
+   "end": 45.016624
+  },
+  {
+   "word": "your",
+   "start": 45.016625,
+   "end": 45.136812
+  },
+  {
+   "word": "legal",
+   "start": 45.136812,
+   "end": 45.545457
+  },
+  {
+   "word": "tenancy",
+   "start": 45.5575,
+   "end": 45.978165999999995
+  },
+  {
+   "word": "agreement",
+   "start": 45.978166,
+   "end": 46.350770000000004
+  },
+  {
+   "word": "online.",
+   "start": 46.3627699,
+   "end": 46.8315199
+  },
+  {
+   "word": "Zero",
+   "start": 47.228166,
+   "end": 47.516624
+  },
+  {
+   "word": "paperwork.",
+   "start": 47.516625,
+   "end": 48.141625
+  },
+  {
+   "word": "Zero",
+   "start": 48.52625,
+   "end": 48.874812
+  },
+  {
+   "word": "stress.",
+   "start": 48.886812,
+   "end": 49.547874
+  },
+  {
+   "word": "Search.",
+   "start": 50.278937,
+   "end": 50.718749
+  },
+  {
+   "word": "Book.",
+   "start": 51.100687,
+   "end": 51.309020000000004
+  },
+  {
+   "word": "Sign.",
+   "start": 51.6793949,
+   "end": 52.0613319
+  },
+  {
+   "word": "Welcome",
+   "start": 52.443291,
+   "end": 52.709499
+  },
+  {
+   "word": "home",
+   "start": 52.721062,
+   "end": 52.975687
+  },
+  {
+   "word": "with",
+   "start": 52.9872699,
+   "end": 53.114581900000005
+  },
+  {
+   "word": "Wohna.",
+   "start": 53.1261449,
+   "end": 53.5312279
+  }
+ ]
+}

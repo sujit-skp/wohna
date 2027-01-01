@@ -1,0 +1,653 @@
+{
+"duration": 53.683,
+"words": [
+{
+"i": 0,
+"word": "Never",
+"start": 0.177,
+"end": 0.51
+},
+{
+"i": 1,
+"word": "wire",
+"start": 0.511,
+"end": 0.733
+},
+{
+"i": 2,
+"word": "your",
+"start": 0.733,
+"end": 0.918
+},
+{
+"i": 3,
+"word": "2,000 euro",
+"start": 0.918,
+"end": 1.51
+},
+{
+"i": 4,
+"word": "deposit",
+"start": 1.511,
+"end": 1.881
+},
+{
+"i": 5,
+"word": "before",
+"start": 1.881,
+"end": 2.14
+},
+{
+"i": 6,
+"word": "you",
+"start": 2.14,
+"end": 2.251
+},
+{
+"i": 7,
+"word": "see",
+"start": 2.251,
+"end": 2.435
+},
+{
+"i": 8,
+"word": "this.",
+"start": 2.436,
+"end": 2.88
+},
+{
+"i": 9,
+"word": "Moving",
+"start": 3.287,
+"end": 3.584
+},
+{
+"i": 10,
+"word": "to",
+"start": 3.585,
+"end": 3.658
+},
+{
+"i": 11,
+"word": "Vienna?",
+"start": 3.658,
+"end": 4.251
+},
+{
+"i": 12,
+"word": "How",
+"start": 4.585,
+"end": 4.77
+},
+{
+"i": 13,
+"word": "do",
+"start": 4.77,
+"end": 4.844
+},
+{
+"i": 14,
+"word": "you",
+"start": 4.844,
+"end": 4.955
+},
+{
+"i": 15,
+"word": "stop",
+"start": 4.955,
+"end": 5.177
+},
+{
+"i": 16,
+"word": "losing",
+"start": 5.177,
+"end": 5.473
+},
+{
+"i": 17,
+"word": "money?",
+"start": 5.474,
+"end": 5.955
+},
+{
+"i": 18,
+"word": "Sketchy",
+"start": 6.434,
+"end": 6.878
+},
+{
+"i": 19,
+"word": "listings.",
+"start": 6.878,
+"end": 7.618
+},
+{
+"i": 20,
+"word": "Strangers",
+"start": 7.73,
+"end": 8.211
+},
+{
+"i": 21,
+"word": "asking",
+"start": 8.211,
+"end": 8.544
+},
+{
+"i": 22,
+"word": "for",
+"start": 8.545,
+"end": 8.656
+},
+{
+"i": 23,
+"word": "money.",
+"start": 8.656,
+"end": 9.137
+},
+{
+"i": 24,
+"word": "Contracts",
+"start": 9.396,
+"end": 9.877
+},
+{
+"i": 25,
+"word": "you",
+"start": 9.878,
+"end": 9.989
+},
+{
+"i": 26,
+"word": "can't",
+"start": 9.989,
+"end": 10.285
+},
+{
+"i": 27,
+"word": "even",
+"start": 10.285,
+"end": 10.433
+},
+{
+"i": 28,
+"word": "read.",
+"start": 10.434,
+"end": 10.841
+},
+{
+"i": 29,
+"word": "Meet",
+"start": 12.153,
+"end": 12.375
+},
+{
+"i": 30,
+"word": "Wohna.",
+"start": 12.375,
+"end": 12.819
+},
+{
+"i": 31,
+"word": "Search,",
+"start": 13.116,
+"end": 13.634
+},
+{
+"i": 32,
+"word": "book",
+"start": 13.634,
+"end": 14.003
+},
+{
+"i": 33,
+"word": "and",
+"start": 14.003,
+"end": 14.151
+},
+{
+"i": 34,
+"word": "sign",
+"start": 14.152,
+"end": 14.485
+},
+{
+"i": 35,
+"word": "rental",
+"start": 14.485,
+"end": 14.745
+},
+{
+"i": 36,
+"word": "homes,",
+"start": 14.745,
+"end": 15.152
+},
+{
+"i": 37,
+"word": "entirely",
+"start": 15.19,
+"end": 15.708
+},
+{
+"i": 38,
+"word": "online.",
+"start": 15.708,
+"end": 16.152
+},
+{
+"i": 39,
+"word": "Search",
+"start": 16.846,
+"end": 17.286
+},
+{
+"i": 40,
+"word": "verified",
+"start": 17.286,
+"end": 17.846
+},
+{
+"i": 41,
+"word": "homes",
+"start": 17.846,
+"end": 18.206
+},
+{
+"i": 42,
+"word": "across",
+"start": 18.206,
+"end": 18.606
+},
+{
+"i": 43,
+"word": "Vienna.",
+"start": 18.606,
+"end": 19.205
+},
+{
+"i": 44,
+"word": "Student",
+"start": 19.687,
+"end": 20.11
+},
+{
+"i": 45,
+"word": "rooms.",
+"start": 20.11,
+"end": 20.802
+},
+{
+"i": 46,
+"word": "Furnished",
+"start": 20.994,
+"end": 21.455
+},
+{
+"i": 47,
+"word": "studios.",
+"start": 21.456,
+"end": 22.301
+},
+{
+"i": 48,
+"word": "Business",
+"start": 22.61,
+"end": 23.033
+},
+{
+"i": 49,
+"word": "stays",
+"start": 23.033,
+"end": 23.379
+},
+{
+"i": 50,
+"word": "with",
+"start": 23.379,
+"end": 23.532
+},
+{
+"i": 51,
+"word": "flexible",
+"start": 23.533,
+"end": 24.033
+},
+{
+"i": 52,
+"word": "terms.",
+"start": 24.033,
+"end": 24.648
+},
+{
+"i": 53,
+"word": "Verified",
+"start": 25.259,
+"end": 25.779
+},
+{
+"i": 54,
+"word": "listings",
+"start": 25.779,
+"end": 26.259
+},
+{
+"i": 55,
+"word": "get",
+"start": 26.259,
+"end": 26.459
+},
+{
+"i": 56,
+"word": "extra",
+"start": 26.459,
+"end": 26.819
+},
+{
+"i": 57,
+"word": "checks,",
+"start": 26.819,
+"end": 27.378
+},
+{
+"i": 58,
+"word": "so",
+"start": 27.499,
+"end": 27.659
+},
+{
+"i": 59,
+"word": "you",
+"start": 27.659,
+"end": 27.778
+},
+{
+"i": 60,
+"word": "can",
+"start": 27.778,
+"end": 27.938
+},
+{
+"i": 61,
+"word": "trust",
+"start": 27.938,
+"end": 28.298
+},
+{
+"i": 62,
+"word": "what",
+"start": 28.298,
+"end": 28.459
+},
+{
+"i": 63,
+"word": "you",
+"start": 28.459,
+"end": 28.579
+},
+{
+"i": 64,
+"word": "see.",
+"start": 28.579,
+"end": 29.019
+},
+{
+"i": 65,
+"word": "Found",
+"start": 29.921,
+"end": 30.212
+},
+{
+"i": 66,
+"word": "the",
+"start": 30.213,
+"end": 30.338
+},
+{
+"i": 67,
+"word": "one?",
+"start": 30.338,
+"end": 30.879
+},
+{
+"i": 68,
+"word": "Chat",
+"start": 31.005,
+"end": 31.296
+},
+{
+"i": 69,
+"word": "with",
+"start": 31.296,
+"end": 31.462
+},
+{
+"i": 70,
+"word": "the",
+"start": 31.463,
+"end": 31.546
+},
+{
+"i": 71,
+"word": "provider",
+"start": 31.546,
+"end": 31.962
+},
+{
+"i": 72,
+"word": "directly,",
+"start": 31.963,
+"end": 32.711
+},
+{
+"i": 73,
+"word": "and",
+"start": 32.796,
+"end": 32.962
+},
+{
+"i": 74,
+"word": "secure",
+"start": 32.963,
+"end": 33.379
+},
+{
+"i": 75,
+"word": "your",
+"start": 33.38,
+"end": 33.545
+},
+{
+"i": 76,
+"word": "booking",
+"start": 33.545,
+"end": 33.837
+},
+{
+"i": 77,
+"word": "through",
+"start": 33.838,
+"end": 34.129
+},
+{
+"i": 78,
+"word": "a",
+"start": 34.13,
+"end": 34.171
+},
+{
+"i": 79,
+"word": "protected",
+"start": 34.171,
+"end": 34.587
+},
+{
+"i": 80,
+"word": "process.",
+"start": 34.588,
+"end": 35.338
+},
+{
+"i": 81,
+"word": "Your",
+"start": 35.767,
+"end": 35.967
+},
+{
+"i": 82,
+"word": "payment",
+"start": 35.967,
+"end": 36.207
+},
+{
+"i": 83,
+"word": "is",
+"start": 36.207,
+"end": 36.327
+},
+{
+"i": 84,
+"word": "only",
+"start": 36.327,
+"end": 36.567
+},
+{
+"i": 85,
+"word": "released",
+"start": 36.567,
+"end": 37.047
+},
+{
+"i": 86,
+"word": "after",
+"start": 37.047,
+"end": 37.287
+},
+{
+"i": 87,
+"word": "a",
+"start": 37.287,
+"end": 37.327
+},
+{
+"i": 88,
+"word": "successful",
+"start": 37.327,
+"end": 37.927
+},
+{
+"i": 89,
+"word": "move-in.",
+"start": 37.927,
+"end": 38.367
+},
+{
+"i": 90,
+"word": "Then",
+"start": 39.027,
+"end": 39.267
+},
+{
+"i": 91,
+"word": "review",
+"start": 39.267,
+"end": 39.907
+},
+{
+"i": 92,
+"word": "and",
+"start": 39.947,
+"end": 40.147
+},
+{
+"i": 93,
+"word": "sign",
+"start": 40.147,
+"end": 40.467
+},
+{
+"i": 94,
+"word": "your",
+"start": 40.467,
+"end": 40.627
+},
+{
+"i": 95,
+"word": "rental",
+"start": 40.627,
+"end": 40.866
+},
+{
+"i": 96,
+"word": "agreement",
+"start": 40.866,
+"end": 41.266
+},
+{
+"i": 97,
+"word": "online.",
+"start": 41.266,
+"end": 41.826
+},
+{
+"i": 98,
+"word": "No",
+"start": 42.186,
+"end": 42.427
+},
+{
+"i": 99,
+"word": "printer.",
+"start": 42.427,
+"end": 42.987
+},
+{
+"i": 100,
+"word": "No",
+"start": 43.107,
+"end": 43.347
+},
+{
+"i": 101,
+"word": "paperwork.",
+"start": 43.347,
+"end": 43.947
+},
+{
+"i": 102,
+"word": "Search.",
+"start": 44.874,
+"end": 45.762
+},
+{
+"i": 103,
+"word": "Book.",
+"start": 45.762,
+"end": 46.539
+},
+{
+"i": 104,
+"word": "Sign.",
+"start": 46.651,
+"end": 47.242
+},
+{
+"i": 105,
+"word": "Wohna.",
+"start": 47.944,
+"end": 48.36
+},
+{
+"i": 106,
+"word": "Just",
+"start": 48.944,
+"end": 49.194
+},
+{
+"i": 107,
+"word": "move.",
+"start": 49.194,
+"end": 49.652
+}
+]
+}

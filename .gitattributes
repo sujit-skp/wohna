@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.npz binary
+*.docx binary
+# delivered videos are too big for plain git (GitHub refuses files over 100 MB)
+promos/*/final/**/*.mp4 filter=lfs diff=lfs merge=lfs -text

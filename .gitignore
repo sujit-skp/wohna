@@ -1,0 +1,21 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# installs and caches
+node_modules/
+.venv/
+__pycache__/
+.DS_Store
+*.log
+logs/
+
+# working output: re-made by the tools, never shared
+promos/*/renders/
+promos/*/media/images/stills/
+promos/*/media/images/inbox/
+promos/*/media/audio/mix-pre.wav
+
+# which promo the Flow extension is loaded with (absolute path, per machine)
+flow/extension/flow_target.json

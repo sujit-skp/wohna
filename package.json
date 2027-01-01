@@ -1,0 +1,32 @@
+{
+  "name": "wohna-videos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Wohna promo videos: Remotion code, voiceover, music, sounds and the Google Flow kit",
+  "type": "module",
+  "scripts": {
+    "check": "node tools/check-setup.mjs",
+    "typecheck": "tsc --noEmit",
+    "voice": "node tools/tts.mjs",
+    "stills": "node tools/stills.mjs",
+    "render": "node tools/render.mjs",
+    "qc": "node tools/qc.mjs",
+    "flow:load": "node flow/load.mjs",
+    "flow:chrome": "node flow/start.mjs"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.530",
+    "@remotion/cli": "4.0.530",
+    "@remotion/google-fonts": "4.0.530",
+    "@remotion/renderer": "4.0.530",
+    "microsoft-cognitiveservices-speech-sdk": "^1.52.0",
+    "playwright-core": "^1.50.0",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.530"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.7",
+    "typescript": "5.9.3"
+  }
+}

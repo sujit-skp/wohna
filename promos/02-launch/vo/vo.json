@@ -1,0 +1,546 @@
+{
+ "engine": "azure",
+ "text": "[urgent] Never wire your 2,000 euro deposit before you see this. Moving to Vienna? How do you stop losing money?\n[urgent] Sketchy listings. Strangers asking for money. Contracts you can't even read.\n[excited] Meet Wohna. Search, book and sign rental homes, entirely online.\n[confident] Search verified homes across Vienna.\n[playful] Student rooms. Furnished studios. Business stays with flexible terms.\n[confident] Verified listings get extra checks, so you can trust what you see.\n[warm encouragement] Found the one? Chat with the provider directly, and secure your booking through a protected process.\n[confident] Your payment is only released after a successful move-in.\n[confident] Then review and sign your rental agreement online. No printer. No paperwork.\n[excited] Search. Book. Sign.\n[warm encouragement] Wohna. Just move.",
+ "words": [
+  {
+   "word": "Never",
+   "start": 0.027,
+   "end": 0.36000000000000004
+  },
+  {
+   "word": "wire",
+   "start": 0.361,
+   "end": 0.583
+  },
+  {
+   "word": "your",
+   "start": 0.583,
+   "end": 0.768
+  },
+  {
+   "word": "2,000 euro",
+   "start": 0.768,
+   "end": 1.3599999999999999
+  },
+  {
+   "word": "deposit",
+   "start": 1.361,
+   "end": 1.7309999999999999
+  },
+  {
+   "word": "before",
+   "start": 1.731,
+   "end": 1.9900000000000002
+  },
+  {
+   "word": "you",
+   "start": 1.99,
+   "end": 2.101
+  },
+  {
+   "word": "see",
+   "start": 2.101,
+   "end": 2.285
+  },
+  {
+   "word": "this.",
+   "start": 2.286,
+   "end": 2.73
+  },
+  {
+   "word": "Moving",
+   "start": 3.137,
+   "end": 3.434
+  },
+  {
+   "word": "to",
+   "start": 3.435,
+   "end": 3.508
+  },
+  {
+   "word": "Vienna?",
+   "start": 3.508,
+   "end": 4.101
+  },
+  {
+   "word": "How",
+   "start": 4.435,
+   "end": 4.619999999999999
+  },
+  {
+   "word": "do",
+   "start": 4.62,
+   "end": 4.694
+  },
+  {
+   "word": "you",
+   "start": 4.694,
+   "end": 4.805
+  },
+  {
+   "word": "stop",
+   "start": 4.805,
+   "end": 5.027
+  },
+  {
+   "word": "losing",
+   "start": 5.027,
+   "end": 5.323
+  },
+  {
+   "word": "money?",
+   "start": 5.324,
+   "end": 5.805
+  },
+  {
+   "word": "Sketchy",
+   "start": 6.284,
+   "end": 6.728
+  },
+  {
+   "word": "listings.",
+   "start": 6.728,
+   "end": 7.468
+  },
+  {
+   "word": "Strangers",
+   "start": 7.58,
+   "end": 8.061
+  },
+  {
+   "word": "asking",
+   "start": 8.061,
+   "end": 8.394
+  },
+  {
+   "word": "for",
+   "start": 8.395,
+   "end": 8.506
+  },
+  {
+   "word": "money.",
+   "start": 8.506,
+   "end": 8.987
+  },
+  {
+   "word": "Contracts",
+   "start": 9.246,
+   "end": 9.727
+  },
+  {
+   "word": "you",
+   "start": 9.728,
+   "end": 9.839
+  },
+  {
+   "word": "can't",
+   "start": 9.839,
+   "end": 10.135
+  },
+  {
+   "word": "even",
+   "start": 10.135,
+   "end": 10.283
+  },
+  {
+   "word": "read.",
+   "start": 10.284,
+   "end": 10.691
+  },
+  {
+   "word": "Meet",
+   "start": 11.303,
+   "end": 11.525
+  },
+  {
+   "word": "Wohna.",
+   "start": 11.525,
+   "end": 11.969000000000001
+  },
+  {
+   "word": "Search,",
+   "start": 12.266,
+   "end": 12.784
+  },
+  {
+   "word": "book",
+   "start": 12.784,
+   "end": 13.153
+  },
+  {
+   "word": "and",
+   "start": 13.153,
+   "end": 13.301
+  },
+  {
+   "word": "sign",
+   "start": 13.302,
+   "end": 13.635
+  },
+  {
+   "word": "rental",
+   "start": 13.635,
+   "end": 13.895
+  },
+  {
+   "word": "homes,",
+   "start": 13.895,
+   "end": 14.302
+  },
+  {
+   "word": "entirely",
+   "start": 14.34,
+   "end": 14.858
+  },
+  {
+   "word": "online.",
+   "start": 14.858,
+   "end": 15.302000000000001
+  },
+  {
+   "word": "Search",
+   "start": 15.746,
+   "end": 16.186
+  },
+  {
+   "word": "verified",
+   "start": 16.186,
+   "end": 16.746
+  },
+  {
+   "word": "homes",
+   "start": 16.746,
+   "end": 17.105999999999998
+  },
+  {
+   "word": "across",
+   "start": 17.106,
+   "end": 17.506
+  },
+  {
+   "word": "Vienna.",
+   "start": 17.506,
+   "end": 18.105
+  },
+  {
+   "word": "Student",
+   "start": 18.587,
+   "end": 19.009999999999998
+  },
+  {
+   "word": "rooms.",
+   "start": 19.01,
+   "end": 19.702
+  },
+  {
+   "word": "Furnished",
+   "start": 19.894,
+   "end": 20.354999999999997
+  },
+  {
+   "word": "studios.",
+   "start": 20.356,
+   "end": 21.201
+  },
+  {
+   "word": "Business",
+   "start": 21.51,
+   "end": 21.933
+  },
+  {
+   "word": "stays",
+   "start": 21.933,
+   "end": 22.279
+  },
+  {
+   "word": "with",
+   "start": 22.279,
+   "end": 22.432
+  },
+  {
+   "word": "flexible",
+   "start": 22.433,
+   "end": 22.933
+  },
+  {
+   "word": "terms.",
+   "start": 22.933,
+   "end": 23.548
+  },
+  {
+   "word": "Verified",
+   "start": 24.159,
+   "end": 24.679
+  },
+  {
+   "word": "listings",
+   "start": 24.679,
+   "end": 25.159
+  },
+  {
+   "word": "get",
+   "start": 25.159,
+   "end": 25.358999999999998
+  },
+  {
+   "word": "extra",
+   "start": 25.359,
+   "end": 25.719
+  },
+  {
+   "word": "checks,",
+   "start": 25.719,
+   "end": 26.278000000000002
+  },
+  {
+   "word": "so",
+   "start": 26.399,
+   "end": 26.559
+  },
+  {
+   "word": "you",
+   "start": 26.559,
+   "end": 26.678
+  },
+  {
+   "word": "can",
+   "start": 26.678,
+   "end": 26.838
+  },
+  {
+   "word": "trust",
+   "start": 26.838,
+   "end": 27.198
+  },
+  {
+   "word": "what",
+   "start": 27.198,
+   "end": 27.359
+  },
+  {
+   "word": "you",
+   "start": 27.359,
+   "end": 27.479000000000003
+  },
+  {
+   "word": "see.",
+   "start": 27.479,
+   "end": 27.919
+  },
+  {
+   "word": "Found",
+   "start": 28.621,
+   "end": 28.912
+  },
+  {
+   "word": "the",
+   "start": 28.913,
+   "end": 29.038
+  },
+  {
+   "word": "one?",
+   "start": 29.038,
+   "end": 29.579
+  },
+  {
+   "word": "Chat",
+   "start": 29.705,
+   "end": 29.996
+  },
+  {
+   "word": "with",
+   "start": 29.996,
+   "end": 30.162
+  },
+  {
+   "word": "the",
+   "start": 30.163,
+   "end": 30.246
+  },
+  {
+   "word": "provider",
+   "start": 30.246,
+   "end": 30.662
+  },
+  {
+   "word": "directly,",
+   "start": 30.663,
+   "end": 31.411
+  },
+  {
+   "word": "and",
+   "start": 31.496,
+   "end": 31.662
+  },
+  {
+   "word": "secure",
+   "start": 31.663,
+   "end": 32.079
+  },
+  {
+   "word": "your",
+   "start": 32.08,
+   "end": 32.245
+  },
+  {
+   "word": "booking",
+   "start": 32.245,
+   "end": 32.537
+  },
+  {
+   "word": "through",
+   "start": 32.538,
+   "end": 32.82899999999999
+  },
+  {
+   "word": "a",
+   "start": 32.83,
+   "end": 32.870999999999995
+  },
+  {
+   "word": "protected",
+   "start": 32.871,
+   "end": 33.287
+  },
+  {
+   "word": "process.",
+   "start": 33.288,
+   "end": 34.038
+  },
+  {
+   "word": "Your",
+   "start": 34.467,
+   "end": 34.667
+  },
+  {
+   "word": "payment",
+   "start": 34.667,
+   "end": 34.907000000000004
+  },
+  {
+   "word": "is",
+   "start": 34.907,
+   "end": 35.026999999999994
+  },
+  {
+   "word": "only",
+   "start": 35.027,
+   "end": 35.267
+  },
+  {
+   "word": "released",
+   "start": 35.267,
+   "end": 35.747
+  },
+  {
+   "word": "after",
+   "start": 35.747,
+   "end": 35.987
+  },
+  {
+   "word": "a",
+   "start": 35.987,
+   "end": 36.027
+  },
+  {
+   "word": "successful",
+   "start": 36.027,
+   "end": 36.627
+  },
+  {
+   "word": "move-in.",
+   "start": 36.627,
+   "end": 37.067
+  },
+  {
+   "word": "Then",
+   "start": 37.727,
+   "end": 37.967
+  },
+  {
+   "word": "review",
+   "start": 37.967,
+   "end": 38.607
+  },
+  {
+   "word": "and",
+   "start": 38.647,
+   "end": 38.847
+  },
+  {
+   "word": "sign",
+   "start": 38.847,
+   "end": 39.167
+  },
+  {
+   "word": "your",
+   "start": 39.167,
+   "end": 39.327
+  },
+  {
+   "word": "rental",
+   "start": 39.327,
+   "end": 39.565999999999995
+  },
+  {
+   "word": "agreement",
+   "start": 39.566,
+   "end": 39.966
+  },
+  {
+   "word": "online.",
+   "start": 39.966,
+   "end": 40.526
+  },
+  {
+   "word": "No",
+   "start": 40.886,
+   "end": 41.127
+  },
+  {
+   "word": "printer.",
+   "start": 41.127,
+   "end": 41.687000000000005
+  },
+  {
+   "word": "No",
+   "start": 41.807,
+   "end": 42.047000000000004
+  },
+  {
+   "word": "paperwork.",
+   "start": 42.047,
+   "end": 42.647
+  },
+  {
+   "word": "Search.",
+   "start": 43.224,
+   "end": 44.111999999999995
+  },
+  {
+   "word": "Book.",
+   "start": 44.112,
+   "end": 44.889
+  },
+  {
+   "word": "Sign.",
+   "start": 45.001,
+   "end": 45.592
+  },
+  {
+   "word": "Wohna.",
+   "start": 46.294,
+   "end": 46.709999999999994
+  },
+  {
+   "word": "Just",
+   "start": 47.294,
+   "end": 47.544
+  },
+  {
+   "word": "move.",
+   "start": 47.544,
+   "end": 48.001999999999995
+  }
+ ]
+}
